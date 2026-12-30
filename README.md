@@ -71,6 +71,7 @@ The strategies are compared using metrics including:
 ## Repository Contents
 
 - `Quantitative_Comparison_of_Trading_Strategies.ipynb` — Complete research notebook with code, analysis, statistics, and visualizations.
+- `results/macd/` — Exported MACD results: the full trade list, summary statistics, and the Winsorized long and short checks.
 
 ---
 
