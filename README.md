@@ -78,6 +78,16 @@ These comparison charts include the notebook's simulated -20% stop-loss. The fil
 
 ---
 
+## How to Run
+
+1. Install the packages: `pip install -r requirements.txt`.
+2. Download the list of Nifty 500 stocks (`ind_nifty500list.csv`) from the [NSE website](https://www.nseindia.com/static/products-services/indices-nifty500-index) and save it next to the notebook. The notebook adds the `.NS` ending that Yahoo Finance needs.
+3. Open the notebook and run the cells in order. Prices are downloaded from Yahoo Finance.
+
+The results will differ slightly from those shown here, because NSE updates the list and new prices are added every day.
+
+---
+
 ## Repository Contents
 
 - `Quantitative_Comparison_of_Trading_Strategies.ipynb` — Complete research notebook with code, analysis, statistics, and visualizations.
