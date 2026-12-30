@@ -56,6 +56,16 @@ The strategies are compared using metrics including:
 
 ---
 
+## Charts
+
+![Strategy performance comparison](figures/01_performance_comparison.png)
+
+![Risk against reward](figures/02_risk_reward_map.png)
+
+These comparison charts include the notebook's simulated -20% stop-loss. The files in `results/macd/` are from before that step, so their figures differ slightly. More charts are in `figures/`.
+
+---
+
 ## Technologies Used
 
 - Python
@@ -71,7 +81,9 @@ The strategies are compared using metrics including:
 ## Repository Contents
 
 - `Quantitative_Comparison_of_Trading_Strategies.ipynb` — Complete research notebook with code, analysis, statistics, and visualizations.
+- `figures/` — Charts exported from the notebook.
 - `results/macd/` — Exported MACD results: the full trade list, summary statistics, and the Winsorized long and short checks.
+- `requirements.txt` — Python packages used.
 
 ---
 
