@@ -93,4 +93,4 @@ This repository is intended solely for quantitative research and educational pur
 
 ---
 
-**Author:** Navon Shapurkar
+**Author:** Navon Isaac Shapurkar
